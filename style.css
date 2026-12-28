@@ -1,0 +1,54 @@
+[data-testid="stHeader"]{background:transparent;height:1rem;}
+.block-container{padding-top:1.9rem;max-width:1440px;padding-bottom:4rem;}
+header[data-testid="stHeader"]{display:none;}
+.mil-header{display:flex;align-items:center;gap:15px;border-bottom:1px solid #dfeae7;padding:3px 0 19px;margin-bottom:.25rem;}
+.mil-header svg{flex-shrink:0}
+.mil-logo{font-size:1.65rem;font-weight:760;letter-spacing:-.055em;line-height:1.15;color:#143c3d;}
+.mil-logo span{color:#007c70;}
+.mil-sub{font-size:.92rem;letter-spacing:.003em;color:#4b6767;margin-top:3px;}
+.mil-mark{margin-left:auto;font-size:.72rem;letter-spacing:.095em;color:#517170;font-weight:600;text-align:right;}
+.mil-mark b{display:inline-block;font-weight:700;letter-spacing:.025em;color:#006358;background:#e6f6f1;border-radius:9px;padding:.26rem .52rem;margin-left:10px;}
+.summary{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:0 0 .3rem;}
+.metric{position:relative;padding:14px 18px 12px;border:1px solid #dce8e5;border-radius:15px;background:#fbfdfc;}
+.metric span{font-size:.86rem;display:block;font-weight:550;color:#526966;}
+.metric strong{font-size:1.95rem;display:block;line-height:1.26;letter-spacing:-.04em;font-weight:650;margin-top:.23rem;color:#133838;}
+.metric:first-child{background:#075c59;border-color:#075c59;}
+.metric:first-child strong,.metric:first-child span{color:#fff;}
+.metric.late{background:#fff5f2;border-color:#f7d2c7;}
+.metric.late strong,.late-text{color:#b33323;}
+.metric.soon{background:#fff9ed;border-color:#f8e6bd;}
+.metric.soon strong,.soon-text{color:#946008;}
+.stButton button,.stDownloadButton button,.stFormSubmitButton button{border-radius:10px;font-weight:550;min-height:2.65rem;}
+[data-testid="stVerticalBlockBorderWrapper"]{border-radius:15px;}
+[data-testid="stForm"]{border-radius:16px;}
+.mil-paper{font-size:1.1rem;line-height:1.35;font-weight:650;letter-spacing:-.013em;color:#133737;overflow-wrap:anywhere;margin:.28rem 0;}
+.mil-muted{color:#506969;font-size:.89rem;overflow-wrap:anywhere;}
+.tag{display:inline-block;color:#0b695d;font-size:.78rem;font-weight:630;border-radius:7px;background:#e6f5f0;padding:3px 8px;margin-right:8px;}
+.subtag{color:#53676a;font-size:.81rem;font-weight:550;}
+.period{font-size:.88rem;line-height:1.5;}
+.mil-section{font-size:1.15rem;font-weight:680;letter-spacing:-.018em;color:#123835;margin-top:.45rem;}
+.mil-blank{text-align:center;padding:2rem 1rem;border-radius:16px;background:#f5f9f8;border:1px dashed #bdd7d2;color:#4d6766;}
+.mil-blank b{display:block;color:#183f3e;font-size:1.17rem;margin-bottom:.35rem;}
+.mil-badge{font-weight:600;font-size:.9rem;color:#006960;}
+.mil-person{font-size:.9rem;font-weight:520;overflow-wrap:anywhere;line-height:1.4;}
+.mil-person span{color:#627774;}
+@media(max-width:750px){.mil-mark{display:none}.mil-header svg{width:39px}.summary{grid-template-columns:1fr 1fr;gap:8px}.metric:first-child{grid-column:span 2}.metric{padding:10px 14px}.mil-logo{font-size:1.42rem}.block-container{padding-top:1.3rem;padding-left:1.1rem;padding-right:1.1rem}}
+
+/* Scoped to the visit list alongside the tracker. */
+.st-key-recent_visitors .mv-heading{font-size:1.08rem;font-weight:680;letter-spacing:-.018em;color:#123835;}
+.st-key-recent_visitors .mv-subtitle,.st-key-recent_visitors .mv-when{font-size:.84rem;line-height:1.45;color:#526966;}
+.st-key-recent_visitors .mv-subtitle{margin-top:3px;}
+.st-key-recent_visitors .mv-list{max-height:22rem;overflow-y:auto;margin-top:.7rem;}
+.st-key-recent_visitors .mv-person{padding:.65rem .12rem;border-top:1px solid #dfeae7;}
+.st-key-recent_visitors .mv-person:last-child{padding-bottom:0;}
+.st-key-recent_visitors .mv-top{display:flex;gap:.4rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin-bottom:.16rem;}
+.st-key-recent_visitors .mv-top strong{font-size:.94rem;font-weight:620;overflow-wrap:anywhere;color:#133737;}
+.st-key-recent_visitors .mv-top span{color:#07675e;font-size:.76rem;font-weight:600;background:#e6f5f0;border-radius:6px;padding:2px 7px;white-space:nowrap;}
+@media(max-width:980px){.st-key-paper_and_visitors [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-recent_visitors){flex-wrap:wrap;}
+.st-key-paper_and_visitors [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-recent_visitors)>[data-testid="stColumn"]{flex:1 1 100%;width:100%;min-width:100%;}}
+
+.st-key-team_unlock{margin-top:clamp(1rem,7vh,5rem);background:#fff;padding:clamp(1.15rem,2.4vw,2.2rem);border:1px solid #d7e6e3;border-radius:19px;box-shadow:0 9px 34px #104e4a0b;}
+.st-key-team_unlock .mil-access{display:flex;align-items:center;gap:.45rem;font-size:.73rem;letter-spacing:.11em;font-weight:690;color:#006d66;}
+.st-key-team_unlock h3{letter-spacing:-.035em;color:#143c3d;}
+.st-key-team_unlock [data-testid="stForm"]{padding:0;}
+.st-key-team_unlock input{font-size:1rem;}

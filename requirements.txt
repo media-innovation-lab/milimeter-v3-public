@@ -1,0 +1,12 @@
+streamlit==1.69.0
+pandas==2.2.3
+psycopg[binary]==3.3.10
+certifi>=2025.1
+tzdata>=2025.1
+openpyxl==3.1.5
+python-docx==1.2.0
+pypdf==6.21.4
+defusedxml==0.7.1
+bibtexparser==1.4.4
+rispy==0.10.0
+requests>=2.32.5,<3
